@@ -10,20 +10,6 @@
   "use strict";
 
   /**
-   * Calculate age from birth date (data-birthdate="YYYY-MM-DD")
-   */
-  const ageEl = document.querySelector('#age[data-birthdate]');
-  if (ageEl) {
-    const [y, m, d] = ageEl.dataset.birthdate.split('-').map(Number);
-    const today = new Date();
-    let age = today.getFullYear() - y;
-    if (today.getMonth() + 1 < m || (today.getMonth() + 1 === m && today.getDate() < d)) {
-      age--;
-    }
-    if (age >= 0) ageEl.textContent = age;
-  }
-
-  /**
    * Header toggle
    */
   const headerToggleBtn = document.querySelector('.header-toggle');

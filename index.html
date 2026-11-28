@@ -94,12 +94,11 @@
           <div class="col-lg-8 content">
             <h2>Full Stack Engineer.</h2>
             <p class="fst-italic py-3">
-              I build end-to-end products with React, Vue, Express and FastAPI, and run them on Google Cloud.
+              I build end-to-end web products, from the React and Vue on the frontend to the Express and FastAPI backend, and ship them live.
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>20 October 1996</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span><a
                         href="https://github.com/duyse" target="_blank" rel="noopener">github.com/duyse</a></span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>(778) 237-1320</span></li>
@@ -108,8 +107,6 @@
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span id="age"
-                      data-birthdate="1996-10-20">30</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Eng. Software
                       Engineering</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>duynse[at]gmail[dot]com</span>
@@ -399,6 +396,31 @@
               </div>
             </div><!-- End Portfolio Item -->
 
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
+              <img src="assets/img/masonry-portfolio/doodle.png" class="img-fluid"
+                alt="Doodle in-browser sketch recognition app">
+              <div class="portfolio-info">
+                <h4>Doodle</h4>
+                <p>Sketch recognition with TensorFlow.js, runs in the browser &middot; Live demo</p>
+                <a href="assets/img/masonry-portfolio/doodle.png" title="Doodle"
+                  data-gallery="portfolio-gallery-ai" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://doodle-orpin.vercel.app" title="Open live demo" target="_blank" rel="noopener"
+                  class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <img src="assets/img/masonry-portfolio/mangify.png" class="img-fluid" alt="Mangify manga reading platform">
+              <div class="portfolio-info">
+                <h4>Mangify</h4>
+                <p>Manga reading platform &middot; Live demo</p>
+                <a href="assets/img/masonry-portfolio/mangify.png" title="Mangify"
+                  data-gallery="portfolio-gallery-web" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://mangify-vn.vercel.app/" title="Open live demo" target="_blank" rel="noopener"
+                  class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
           </div><!-- End Portfolio Container -->
 
         </div>
@@ -421,7 +443,7 @@
       </div>
       <div class="container">
         <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Duy Nguyen</strong> <span>All Rights Reserved</span>
+          <span>Copyright &copy; <span id="copyright-year">2026</span></span> <strong class="sitename">Duy Nguyen.</strong> <span>All Rights Reserved</span>
         </div>
         <div class="credits">
           <!-- All the links in the footer should remain intact. -->
@@ -455,6 +477,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+  </script>
 
 </body>
 
